@@ -1,0 +1,15 @@
+---
+layout: post
+title:  "Why still do Advent of Code in 2026?"
+date:   2026-12-14 00:20:00 +0000
+tags: Programming
+---
+
+I'm attempting Advent of Code this year. By hand, of course.
+
+Why? Becuase
+- it's still nice, even if AI(TM) can write all our code
+- it's still a good challenge (except the first day or two when there's more setup)
+- it's still fun!
+
+...maybe I'll actually finish this year's challenge this time.
